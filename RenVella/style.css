@@ -1,0 +1,216 @@
+body {
+    background-color: #eee8f5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #30233d;
+}
+
+header {
+    background-color: rgba(75, 40, 109, 0.95);
+    color: white;
+    text-align: center;
+    padding: 25px;
+
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.30);
+}
+
+h1 {
+    text-align: center;
+    font-size: 42px;
+    text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.45);
+}
+
+h2 {
+    text-align: center;
+}
+
+nav {
+    background-color: rgba(48, 23, 70, 0.95);
+    padding: 10px;
+
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+    opacity: 0.85;
+}
+
+nav a:hover {
+    color: #d9b6ff;
+    opacity: 1;
+    text-shadow: 0px 0px 8px #d9b6ff;
+}
+
+main {
+    width: 85%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.caixa {
+    background-color: rgba(255, 255, 255, 0.88);
+
+    border: 1px solid rgba(198, 169, 220, 0.8);
+    border-radius: 12px;
+
+    padding: 20px;
+    margin-bottom: 25px;
+
+    box-shadow: 0px 5px 15px rgba(48, 23, 70, 0.18);
+
+    transition: 0.3s;
+}
+
+.caixa:hover {
+    box-shadow: 0px 8px 22px rgba(48, 23, 70, 0.30);
+
+    transform: translateY(-3px);
+
+    background-color: rgba(255, 255, 255, 0.96);
+}
+
+.caixa h2 {
+    color: #61358a;
+
+    text-shadow: 1px 2px 4px rgba(97, 53, 138, 0.15);
+}
+
+li {
+    margin: 10px;
+}
+
+a {
+    color: #783da5;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #b05be0;
+}
+
+.botao {
+    display: inline-block;
+
+    background-color: rgba(102, 53, 140, 0.95);
+    color: white;
+
+    padding: 12px 22px;
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    box-shadow: 0px 4px 9px rgba(0, 0, 0, 0.25);
+
+    opacity: 0.90;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #43215f;
+
+    color: white;
+    opacity: 1;
+
+    box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.35);
+
+    transform: translateY(-2px);
+}
+
+input, textarea, select {
+    width: 95%;
+    padding: 10px;
+
+    margin: 8px 0 15px;
+
+    border: 1px solid #b99acb;
+    border-radius: 6px;
+
+    background-color: rgba(255, 255, 255, 0.85);
+
+    box-shadow: inset 0px 2px 5px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+
+    border-color: #783da5;
+
+    box-shadow: 0px 0px 8px rgba(120, 61, 165, 0.40);
+
+    background-color: white;
+}
+
+button {
+    background-color: rgba(102, 53, 140, 0.95);
+
+    color: white;
+    border: none;
+
+    padding: 12px 25px;
+    border-radius: 7px;
+
+    cursor: pointer;
+
+    box-shadow: 0px 4px 9px rgba(0, 0, 0, 0.25);
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #43215f;
+
+    box-shadow: 0px 6px 14px rgba(0, 0, 0, 0.35);
+
+    transform: translateY(-2px);
+}
+
+footer {
+    background-color: rgba(48, 23, 70, 0.96);
+
+    color: white;
+    text-align: center;
+
+    padding: 15px;
+    margin-top: 40px;
+
+    box-shadow: 0px -4px 12px rgba(0, 0, 0, 0.20);
+}
+
+@media (max-width: 600px) {
+
+    main {
+        width: 90%;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .caixa {
+        padding: 15px;
+    }
+
+    input, textarea, select {
+        width: 90%;
+    }
